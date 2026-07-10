@@ -3,8 +3,8 @@
 <div align="center">
 
 📍 Bekasi, Indonesia
- 
- Building scalable web applications, mobile apps, and exploring the future of Artificial Intelligence.
+
+Building scalable web applications, mobile apps, and exploring the future of Artificial Intelligence.
 
 </div>
 
@@ -29,10 +29,10 @@
 ---
 
 ## 🛠️ Tech Stack
+
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,dart,nextjs,react,html,css,bootstrap,tailwind,javascript,php,laravel,nodejs,express,python,mysql,git,github,linux,nginx,vscode,postman" />
 </p>
-
 
 ---
 
@@ -41,21 +41,21 @@
 <div align="center">
   <img
     height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=chyd3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=ffffff&count_private=true&include_all_commits=true&ring_color=3B82F6"
+    src="https://github-readme-stats.shion.dev/api?username=chyd3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=ffffff"
   />
   <img
     height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=chyd3&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=chyd3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=ffffff&langs_count=8"
   />
+
 </div>
 
 <div align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=chyd3&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=chyd3&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
   />
 </div>
-
 
 ---
 
@@ -77,6 +77,6 @@
 
 <div align="center">
 
-⭐️ *Thanks for visiting my profile! Let's build something amazing together.*
+⭐️ _Thanks for visiting my profile! Let's build something amazing together._
 
 </div>
