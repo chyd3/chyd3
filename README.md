@@ -23,6 +23,7 @@ Building scalable web applications, mobile apps, and exploring the future of Art
 - 📱 **Flutter Developer** for Android, iOS, and Web
 - ⚙️ **Backend Developer** using Node.js, Express.js, and MySQL
 - 🤖 Currently exploring AI, LLMs, and AI-powered applications
+- 🧠 Using **OpenCode** (LLM) as AI coding assistant for faster development
 - 🌱 Passionate about clean code, software architecture, and continuous learning
 - 🤝 Open for Freelance, Remote, and Collaboration Opportunities
 
