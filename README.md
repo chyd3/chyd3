@@ -53,7 +53,7 @@ Building scalable web applications, mobile apps, and exploring the future of Art
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=chyd3&theme=tokyonight&hide_border=true"
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=chyd3&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
   />
 </div>
