@@ -19,7 +19,7 @@ Building scalable web applications, mobile apps, and exploring the future of Art
 
 ## 🚀 About Me
 
-- 💻 **Full Stack Developer** with 3+ years experience building web and mobile applications
+- 💻 **Full Stack Developer** with 4+ years experience building web and mobile applications
 - 📱 **Flutter Developer** for Android, iOS, and Web
 - ⚙️ **Backend Developer** using Node.js, Express.js, and MySQL
 - 🤖 Currently exploring AI, LLMs, and AI-powered applications
